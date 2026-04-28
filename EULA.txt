@@ -1,0 +1,22 @@
+CONTRATO DE LICENCIA DE USUARIO FINAL (EULA) PARA DETECTOR DE ANOMALÍAS
+
+IMPORTANTE: LEA ATENTAMENTE ESTE CONTRATO ANTES DE INSTALAR O UTILIZAR ESTE SOFTWARE.
+
+1. CONCESIÓN DE LICENCIA
+Este software se licencia, no se vende. Se le concede una licencia no exclusiva y revocable para usar este software estrictamente para fines de monitoreo de red personal o educativo.
+
+2. RESTRICCIONES
+Usted no puede:
+- Realizar ingeniería inversa, descompilar o desensamblar el software.
+- Utilizar este software para actividades ilegales o maliciosas.
+
+3. EXENCIÓN DE RESPONSABILIDAD
+Este software se proporciona "tal cual", sin garantía de ningún tipo. El autor no se hace responsable de ningún daño derivado del uso de este software.
+
+4. COMPONENTES DE TERCEROS
+Este software requiere Npcap para la funcionalidad de captura de paquetes completa. Al instalar este software, usted acepta instalar Npcap si no está presente en su sistema. Npcap es propiedad de Insecure.Com LLC ("The Nmap Project").
+
+5. TERMINACIÓN
+Esta licencia es efectiva hasta que sea terminada. Sus derechos bajo esta licencia terminarán automáticamente si no cumple con cualquiera de sus términos.
+
+AL HACER CLIC EN "ACEPTO", USTED RECONOCE QUE HA LEÍDO ESTE ACUERDO Y ACEPTA ESTAR OBLIGADO POR SUS TÉRMINOS.

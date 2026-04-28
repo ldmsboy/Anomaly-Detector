@@ -1,0 +1,10 @@
+customtkinter
+scapy
+networkx
+pandas
+reportlab
+matplotlib
+tkintermapview
+geoip2
+pystray
+Pillow
